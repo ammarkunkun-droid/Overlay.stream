@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Touch‑Passthrough Overlay</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      pointer-events: none; /* Agar overlay tidak menyerap sentuhan */
+    }
+    iframe {
+      width: 100vw;
+      height: 100vh;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe src="https://streamlabs.com/alert-box/v3/95B0E00579891C11CFCC0F95F5467ABE01846AACE28CAAC218E90574736290A674C8D6C9FF69B5B9659D110D3525B9C451201864AFD0DBF6F7D4A68D3B1EF72CF69D483E9BC5096A3F6F03AE5D9306F2D7E70030F64A05DB13C02A8DF1CAA4FB14D561734A417F6BFC26F206D832D06F1B6A6BDE304EA58EDA8335875F"></iframe>
+</body>
+</html>
